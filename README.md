@@ -9,3 +9,8 @@ These services include:
 * Full Website Development
 * Website Redesign
 * Website Hosting
+
+This website will consist of potentially 3 different HTML Pages.
+* The Home Page (Which includes information and contacts)
+* The Portfolio Page (Examples of what I can make)
+* The Services Page (The services that the business offers)
