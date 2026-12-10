@@ -14,3 +14,6 @@ This website will consist of potentially 3 different HTML Pages.
 * The Home Page (Which includes information and contacts)
 * The Portfolio Page (Examples of what I can make)
 * The Services Page (The services that the business offers)
+
+The contact section will most likely be a list of places to find me (instagram maybe, number and email)
+Potentially a form will be used to fast track the communication process for customers.
