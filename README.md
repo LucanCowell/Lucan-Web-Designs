@@ -18,4 +18,6 @@ This website will consist of potentially 3 different HTML Pages.
 The contact section will most likely be a list of places to find me (instagram maybe, number and email)
 Potentially a form will be used to fast track the communication process for customers.
 
-My deadline to finish this project is the 1/2/2027 so that I can start the new year with a ready to show website for potential clients
+My deadline to finish this project is the 1/2/2027 so that I can start the new year with a ready to show website for potential clients.
+
+The planning and designing of this project is being done through the use of Figma to create wireframes that effectively showcase the ideal look of the website.
