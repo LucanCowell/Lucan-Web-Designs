@@ -20,4 +20,4 @@ Potentially a form will be used to fast track the communication process for cust
 
 My deadline to finish this project is the 1/2/2027 so that I can start the new year with a ready to show website for potential clients.
 
-The planning and designing of this project is being done through the use of Figma to create wireframes that effectively showcase the ideal look of the website.
+The planning and designing of this project is being done through the use of Figma to create wireframes that effectively showcase the ideal look of the website. These pages will allow me to remain consistant to my designs and ideas, as documentation and preparation allow me to start with a plan.
