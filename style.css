@@ -142,3 +142,11 @@ body {
     margin: 0 auto;
     background-color: var(--mainGrey);
 }
+
+.aboutHeading {
+    font-size: 3rem;
+    color: var(--mainBlack);
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+    margin-bottom: 2rem;
+}
