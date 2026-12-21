@@ -23,12 +23,12 @@ body {
     padding: 0 15px;
     justify-content: center;
     display: flex;
-    align-items: center;
+    align-items: left;
     flex-direction: column;
     background-image: url('./img/backdrop.png');
     background-size:cover;
-    background-position: right;
     background-repeat: no-repeat;
+
 }
 
 .mainHeader {
@@ -41,7 +41,7 @@ body {
 }
 
 .subHeader {
-    text-align: center;
+    text-align: left;
     color: var(--mainBlack);
     font-size: 2rem;
     letter-spacing: 0.2rem;
