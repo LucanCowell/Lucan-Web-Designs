@@ -212,3 +212,29 @@ body {
     letter-spacing: 0.2rem;
     margin-bottom: 2rem;
 }
+
+/* Footer */
+
+.footer {
+    padding: 2rem;
+    background-color: var(--mainBlack);
+    color: var(--mainWhite);
+    text-align: center;
+}
+
+.otherContact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.number {
+    margin: 0 1rem;
+    font-size: 1.5rem;
+}
+
+.email {
+    margin: 0 1rem;
+    font-size: 1.5rem;
+}
