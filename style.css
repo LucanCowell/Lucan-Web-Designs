@@ -62,6 +62,7 @@ body {
     justify-content: center;
     align-items: center;
     margin-top: 2rem;
+    background-color: var(--OxfordNavy);
 }
 
 .navList {
@@ -70,10 +71,12 @@ body {
     justify-content: center;
     align-items: center;
     position: fixed;
-    padding: 1rem 0;
+    padding: 2rem 0;
     margin-top: 4rem;
     margin-bottom: 0;
     width: 100%;
+    background-color: var(--OxfordNavy);
+    opacity: 0.8;
 }
 
 .navItem {
@@ -91,7 +94,7 @@ body {
 }
 
 .navLink:hover {
-    background-color: var(--Seaweed);
+    background-color: var(--YaleBlue);
     scale: 1.1;
     padding: 1rem 2rem;
     opacity: 2;
@@ -107,6 +110,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 0 20px;
+    margin-top: 0.5rem;
 }
 
 .logo {
