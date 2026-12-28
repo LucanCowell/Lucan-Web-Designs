@@ -16,6 +16,16 @@ body {
 
 }
 
+.underline {
+    width: 20rem;
+    height: 0.5rem;
+    background-color: var(--GoldenOrange);
+    margin: 0 auto;
+    margin-top:0;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
 .headerContainer {
     width: 100%;
     height: 100vh;
