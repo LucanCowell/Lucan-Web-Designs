@@ -26,6 +26,11 @@ body {
     position: relative;
 }
 
+.subheader {
+    font-size: 2rem;
+    color: var(--GoldenOrange);
+    text-transform: uppercase;
+}
 .headerContainer {
     width: 100%;
     height: 100vh;
@@ -171,7 +176,7 @@ body {
     background-color: var(--mainWhite);
 }
 
-.aboutHeading h1 {
+.aboutHeader {
     font-size: 5rem;
     color: var(--GoldenSand);
     text-transform: uppercase;
