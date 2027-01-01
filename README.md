@@ -23,3 +23,5 @@ My deadline to finish this project is the 1/2/2027 so that I can start the new y
 The planning and designing of this project is being done through the use of Figma to create wireframes that effectively showcase the ideal look of the website. These pages will allow me to remain consistant to my designs and ideas, as documentation and preparation allow me to start with a plan
 
 The hero section has been designed using Canva, which has allowed for a significantly more aesthetic design, while allowing the interactive features to layer on top of it.
+
+The interactive elements aim to increase engagement and confidence with the users of the website, to increase the chance of interested clients. Plus due to the rise in AI development and its threat to website creation, I hope that this website will appeal to the Anti-AI crowd of people.
