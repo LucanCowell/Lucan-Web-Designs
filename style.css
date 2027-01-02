@@ -173,7 +173,6 @@ body {
     justify-content: center;
     height: 80vh;
     width: 90vw;
-    background-color: var(--mainWhite);
 }
 
 .aboutHeader {
